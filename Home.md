@@ -1,3 +1,5 @@
+## [documentation officielle](https://docs.python.org/fr/3/index.html)
+
 ## [Les types natifs](https://docs.python.org/fr/3/library/stdtypes.html)
 * [int](https://docs.python.org/fr/3/library/functions.html#int) [float](https://docs.python.org/fr/3/library/functions.html#float) [complex](https://docs.python.org/fr/3/library/functions.html#complex)
 * [str](https://docs.python.org/fr/3/library/stdtypes.html#str)
